@@ -1,0 +1,46 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sign in to lk.regtel.ru",
+        "data": {
+          "username": "Username",
+          "password": "Password"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Update password",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Check credentials and whether a CAPTCHA is required.",
+      "cannot_connect": "Cannot read cabinet data. Try again later."
+    },
+    "abort": {
+      "already_configured": "Login already configured.",
+      "reauth_successful": "Password updated."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "balance": {
+        "name": "Balance"
+      },
+      "payment": {
+        "name": "Promised payment"
+      },
+      "status": {
+        "name": "Service status"
+      },
+      "fee": {
+        "name": "Subscription fee"
+      },
+      "last_payment": {
+        "name": "Last payment"
+      }
+    }
+  }
+}

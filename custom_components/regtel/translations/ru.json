@@ -1,0 +1,46 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Вход в lk.regtel.ru",
+        "data": {
+          "username": "Логин",
+          "password": "Пароль"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Обновите пароль",
+        "data": {
+          "password": "Пароль"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Проверьте логин, пароль и наличие капчи в кабинете.",
+      "cannot_connect": "Не удалось получить данные кабинета. Повторите позже."
+    },
+    "abort": {
+      "already_configured": "Логин уже добавлен.",
+      "reauth_successful": "Пароль обновлён."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "balance": {
+        "name": "Баланс"
+      },
+      "payment": {
+        "name": "Обещанный платёж"
+      },
+      "status": {
+        "name": "Статус услуги"
+      },
+      "fee": {
+        "name": "Абонентская плата"
+      },
+      "last_payment": {
+        "name": "Последний платёж"
+      }
+    }
+  }
+}

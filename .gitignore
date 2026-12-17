@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.ha-test/
+.env
+/regtel.zip
+.env.*
+!.env.example
+.DS_Store
+/dist/

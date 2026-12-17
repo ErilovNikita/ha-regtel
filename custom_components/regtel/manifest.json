@@ -1,0 +1,19 @@
+{
+  "domain": "regtel",
+  "name": "РегионТелеком",
+  "categories": [
+    "finance"
+  ],
+  "codeowners": [
+    "@ErilovNikita"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/ErilovNikita/ha-regtel",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/ErilovNikita/ha-regtel/issues",
+  "requirements": [
+    "beautifulsoup4>=4.12,<5"
+  ],
+  "version": "0.5.0"
+}
